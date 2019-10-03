@@ -9,8 +9,8 @@
 
 
 ## TEXT MINING
-* CRAWLING
-* STEMMING
+* Crawling
+* Stemming
 * PROJECT
 
 ## R MARKDOWN
@@ -19,4 +19,4 @@
 
 # Python
 ## Tensorflow
-* Convolutional Neural Network
+* Convolutional Neural Network(CNN)
