@@ -1,4 +1,4 @@
-# R
+# [R](https://github.com/jinahwangkr/J_portfolio/wiki/R)
 ## DATA MINING
 * Artificial Neural Network
 * Decision Tree
