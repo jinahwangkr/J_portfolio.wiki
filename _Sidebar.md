@@ -1,1 +1,6 @@
-## [aaa](https://github.com/jinahwangkr/J_portfolio/wiki/_Sidebar/aaa)
+기술표
+***
+크롤링
+***
+분석기법
+***
