@@ -1,6 +1,25 @@
-기술표
+# R
+## DATA MINING
+* Artificial Neural Network
+* Decision Tree
+* Association analysis
+* Clustering
+* Statistics analysis
+* Data Visualization
+
+
+## TEXT MINING
+* CRAWLING
+* STEMMING
+* PROJECT
+
+## R MARKDOWN
+
 ***
-크롤링
+
+# Python
+## Tensorflow
+* 
 ***
 분석기법
 ***
