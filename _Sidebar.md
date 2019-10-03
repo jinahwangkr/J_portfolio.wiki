@@ -19,7 +19,4 @@
 
 # Python
 ## Tensorflow
-* 
-***
-분석기법
-***
+* Convolutional Neural Network
